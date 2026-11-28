@@ -1,0 +1,34 @@
+﻿================================================================================
+          AUTOMAÇÃO MDF-E V2.4 — EMISSÃO & SUPERVISOR IA
+================================================================================
+
+Guia de Uso Rápido para Operadores:
+
+1. COMO INICIAR:
+   • Basta dar 2 cliques no arquivo: AutomacaoMDFe_V2_4.exe
+   • NÃO É NECESSÁRIO TER PYTHON INSTALADO. O programa já contém tudo embutido.
+
+2. CONEXÃO REMOTA (RDP):
+   • Na tela inicial, informe o IP/Servidor, Usuário e Senha da Área Remota.
+   • Marque "Salvar credenciais" para não precisar digitar novamente.
+   • Clique em "Conectar e abrir painel".
+
+3. SELEÇÃO DA PLANILHA E EMISSÃO:
+   • No campo "1. Planilha do dia", clique em "Selecionar arquivo..." e aponte para a planilha diária (.xlsx / .xlsm / .xlsb).
+   • Selecione a aba correspondente e clique em "Validar / Plano".
+   • No campo "Veículos a emitir", digite os veículos (ex: VC01,VC02) ou deixe "TODOS".
+   • Clique em "RODAR AUTOMAÇÃO MDF-E".
+
+4. PARADA IMEDIATA FORÇADA (SEGURANÇA):
+   • A qualquer momento, se precisar interromper o robô:
+     - Aperte a tecla ESC;
+     - OU simplesmente mexa o mouse;
+     - OU clique no botão vermelho "PARAR AGORA".
+   • O robô para imediatamente no mesmo milissegundo e exibe o Relatório de Placas Feitas x Placas que Faltaram, preenchendo as que restaram no painel.
+
+5. ASSISTÊNCIA E SUPERVISOR IA:
+   • "🤖 SUPERVISOR IA": Abre diagnósticos técnicos e status de alertas.
+   • "💡 AJUDA / PEDIR UPDATE (IA)": Abre o chat onde você pode tirar dúvidas operacionais ou solicitar melhorias no código.
+   • Se houver qualquer falha ou solicitação de melhoria, o sistema gera a solução e envia para autorização do administrador por e-mail!
+
+================================================================================

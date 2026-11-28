@@ -1,0 +1,206 @@
+{
+  "cnpj_cd": "",
+  "municipio_carga": "",
+  "first_driver_sentinel_cpf": "",
+  "worker_auth_secret": "",
+  "last_workbook_folder": "",
+  "calibration": {
+    "points": {
+      "TAB_EMITENTE": {
+        "x": 63,
+        "y": 133
+      },
+      "CD_CNPJ": {
+        "x": 177,
+        "y": 218
+      },
+      "CD_PESQUISAR": {
+        "x": 436,
+        "y": 215
+      },
+      "TAB_DADOS": {
+        "x": 149,
+        "y": 128
+      },
+      "DATA_UF": {
+        "x": 82,
+        "y": 291
+      },
+      "DATA_TIPO_EMITENTE": {
+        "x": 248,
+        "y": 285
+      },
+      "DATA_TIPO_TRANSPORTADOR": {
+        "x": 574,
+        "y": 287
+      },
+      "DATA_UF_CARGA": {
+        "x": 89,
+        "y": 477
+      },
+      "DATA_MUNICIPIO_CARGA": {
+        "x": 219,
+        "y": 478
+      },
+      "DATA_UF_DESCARGA": {
+        "x": 773,
+        "y": 474
+      },
+      "TAB_RODOVIARIO": {
+        "x": 224,
+        "y": 129
+      },
+      "SUBTAB_VEICULO_TRACAO": {
+        "x": 134,
+        "y": 175
+      },
+      "VEIC_UF": {
+        "x": 260,
+        "y": 347
+      },
+      "VEIC_CARROCERIA": {
+        "x": 637,
+        "y": 317
+      },
+      "VEIC_RODADO": {
+        "x": 625,
+        "y": 348
+      },
+      "VEIC_TARA": {
+        "x": 857,
+        "y": 347
+      },
+      "VEIC_PLACA": {
+        "x": 862,
+        "y": 315
+      },
+      "VEIC_MOTORISTA": {
+        "x": 780,
+        "y": 493
+      },
+      "VEIC_CPF": {
+        "x": 794,
+        "y": 563
+      },
+      "TAB_INFO_DOCUMENTOS": {
+        "x": 360,
+        "y": 132
+      },
+      "SUBTAB_MUNICIPIO_DESCARGA": {
+        "x": 174,
+        "y": 177
+      },
+      "DESC_UF": {
+        "x": 115,
+        "y": 250
+      },
+      "DESC_MUNICIPIO": {
+        "x": 386,
+        "y": 244
+      },
+      "DESC_INCLUIR": {
+        "x": 110,
+        "y": 661
+      },
+      "SUBTAB_NOTA_FISCAL": {
+        "x": 381,
+        "y": 177
+      },
+      "NF_UF": {
+        "x": 114,
+        "y": 255
+      },
+      "NF_MUNICIPIO": {
+        "x": 369,
+        "y": 259
+      },
+      "NF_NUMERO": {
+        "x": 486,
+        "y": 302
+      },
+      "NF_SERIE": {
+        "x": 739,
+        "y": 303
+      },
+      "NF_INCLUIR": {
+        "x": 119,
+        "y": 650
+      },
+      "TAB_INFO_ADICIONAIS": {
+        "x": 843,
+        "y": 132
+      },
+      "ROTA_ADICIONAL": {
+        "x": 119,
+        "y": 226
+      },
+      "FECHAR_MDFE": {
+        "x": 978,
+        "y": 51
+      },
+      "ABRIR_MDFE": {
+        "x": 252,
+        "y": 444
+      },
+      "SALVAR_MDFE": {
+        "x": 561,
+        "y": 776,
+        "raw_x": 446,
+        "raw_y": 592,
+        "normalized": true
+      },
+      "TRANSMITIR_MDFE": {
+        "x": 686,
+        "y": 776,
+        "raw_x": 554,
+        "raw_y": 591,
+        "normalized": true
+      },
+      "FECHAR_MSG_SALVAR": {
+        "x": 1319,
+        "y": 732,
+        "raw_x": 1055,
+        "raw_y": 555,
+        "normalized": true
+      },
+      "FECHAR_MSG_TRANSMITIR": {
+        "x": 1440,
+        "y": 736,
+        "raw_x": 1152,
+        "raw_y": 558,
+        "normalized": true
+      }
+    },
+    "screen_size": [
+      1920,
+      1080
+    ]
+  },
+  "serie_padrao": "880",
+  "waits": {
+    "after_type": 0.9,
+    "after_select": 0.8,
+    "after_driver_search": 2.2,
+    "after_driver_select": 1.1,
+    "include_base": 4.0,
+    "include_per_note": 0.3,
+    "close_mdfe": 7.0,
+    "open_mdfe": 12.0,
+    "save_msg": 3.5,
+    "transmit_msg": 10.0
+  },
+  "cd_list_position": 18,
+  "save_and_transmit": true,
+  "stop_on_mouse": true,
+  "auto_adjust_screen": false,
+  "url_servidor_nuvem": "",
+  "aprovacao_remota_ativa": true,
+  "usar_ia_local_pasta_ia": true,
+  "ollama_model": "qwen2.5-coder:3b",
+  "provedor_ia": "servidor_central",
+  "email_notificacao": {
+    "resend_api_key": "",
+    "destinatario": "",
+    "ativo": false
+  }
+}

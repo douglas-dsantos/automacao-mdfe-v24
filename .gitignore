@@ -1,0 +1,37 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+_internal/
+DISTRIBUICAO_OPERADORES/
+.build_venv*/
+.venv/
+venv/
+*.exe
+*.zip
+*.bak*
+
+# Configuracoes locais e credenciais (NAO versionar)
+config_mdfe_v24.json
+config_automacao.json
+*.key
+*.pem
+*.der
+.env
+.env.*
+
+# Evidencias operacionais, planilhas e logs
+*.csv
+*.xlsx
+*.xlsb
+*.pdf
+*.png
+*.jpg
+*.ico
+EVIDENCIAS_MDFE_V24/
+IA/
+log_*.txt
+resumo_placas_*.txt
+*.log
